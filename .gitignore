@@ -1,0 +1,9 @@
+# 编译产物与临时输出
+*.exe
+*.o
+*.out
+*.obj
+build/
+
+# 运行生成的报告文件
+*_report.txt
